@@ -1,0 +1,402 @@
+{
+  "Version": 3,
+  "Parameters": [
+    {
+      "Id": "ParamAngleX",
+      "GroupId": "",
+      "Name": "头部左右转 AngleX"
+    },
+    {
+      "Id": "ParamAngleY",
+      "GroupId": "",
+      "Name": "头部抬头低头 AngleY"
+    },
+    {
+      "Id": "ParamAngleZ",
+      "GroupId": "",
+      "Name": "头部可爱歪头 AngleZ"
+    },
+    {
+      "Id": "ParamBodyAngleX",
+      "GroupId": "",
+      "Name": "身体左右转 BodyX"
+    },
+    {
+      "Id": "ParamBodyAngleY",
+      "GroupId": "",
+      "Name": "身体俯仰 BodyY"
+    },
+    {
+      "Id": "ParamBodyAngleZ",
+      "GroupId": "",
+      "Name": "身体摇摆 BodyZ"
+    },
+    {
+      "Id": "ParamBreath",
+      "GroupId": "",
+      "Name": "呼吸起伏 Breath"
+    },
+    {
+      "Id": "ParamEyeLOpen",
+      "GroupId": "",
+      "Name": "左眼开合（零跳变）"
+    },
+    {
+      "Id": "ParamEyeROpen",
+      "GroupId": "",
+      "Name": "右眼开合（零跳变）"
+    },
+    {
+      "Id": "ParamEyeLSmile",
+      "GroupId": "",
+      "Name": "左眼笑眼 SmileL"
+    },
+    {
+      "Id": "ParamEyeRSmile",
+      "GroupId": "",
+      "Name": "右眼笑眼 SmileR"
+    },
+    {
+      "Id": "ParamEyeBallX",
+      "GroupId": "",
+      "Name": "眼球左右（防斜视校准）"
+    },
+    {
+      "Id": "ParamEyeBallY",
+      "GroupId": "",
+      "Name": "眼球上下（防三白眼校准）"
+    },
+    {
+      "Id": "ParamBrowLY",
+      "GroupId": "",
+      "Name": "左眉高低"
+    },
+    {
+      "Id": "ParamBrowRY",
+      "GroupId": "",
+      "Name": "右眉高低"
+    },
+    {
+      "Id": "ParamBrowLAngle",
+      "GroupId": "",
+      "Name": "左眉情绪角"
+    },
+    {
+      "Id": "ParamBrowRAngle",
+      "GroupId": "",
+      "Name": "右眉情绪角"
+    },
+    {
+      "Id": "ParamMouthOpenY",
+      "GroupId": "",
+      "Name": "张嘴幅度（上唇锚定）"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "GroupId": "",
+      "Name": "嘴角情绪 Form"
+    },
+    {
+      "Id": "ParamMouthVariant",
+      "GroupId": "",
+      "Name": "萌系口型切换 (0常规/1O/2U/3猫/4委屈)"
+    },
+    {
+      "Id": "ParamCheek",
+      "GroupId": "",
+      "Name": "樱花粉腮红 Blush"
+    },
+    {
+      "Id": "ParamCheekPuff",
+      "GroupId": "",
+      "Name": "傲娇圆润鼓腮"
+    },
+    {
+      "Id": "ParamCheekSwayX",
+      "GroupId": "",
+      "Name": "脸颊Q弹物理 X"
+    },
+    {
+      "Id": "ParamCheekSwayY",
+      "GroupId": "",
+      "Name": "脸颊Q弹物理 Y"
+    },
+    {
+      "Id": "ParamEyeStarry",
+      "GroupId": "",
+      "Name": "星芒星星眼特效"
+    },
+    {
+      "Id": "ParamEyeTears",
+      "GroupId": "",
+      "Name": "晶莹泪光特效"
+    },
+    {
+      "Id": "ParamHairFront",
+      "GroupId": "",
+      "Name": "前刘海物理摆动"
+    },
+    {
+      "Id": "ParamHairSideL",
+      "GroupId": "",
+      "Name": "左侧发与山茶花发饰物理"
+    },
+    {
+      "Id": "ParamHairSideR",
+      "GroupId": "",
+      "Name": "右侧发与胸发物理"
+    },
+    {
+      "Id": "ParamHairBack",
+      "GroupId": "",
+      "Name": "黑长直大后发物理"
+    },
+    {
+      "Id": "ParamHairPitch",
+      "GroupId": "",
+      "Name": "点头头发上下弹跳"
+    },
+    {
+      "Id": "ParamSkirt",
+      "GroupId": "",
+      "Name": "百褶星空纱裙与胸结物理"
+    },
+    {
+      "Id": "ParamArmL",
+      "GroupId": "",
+      "Name": "左臂优雅挥动"
+    },
+    {
+      "Id": "ParamArmR",
+      "GroupId": "",
+      "Name": "右臂优雅挥动"
+    }
+  ],
+  "ParameterGroups": [],
+  "Parts": [
+    {
+      "Id": "28_hair_back",
+      "Name": "全补全黑长直后发"
+    },
+    {
+      "Id": "27_leg_R",
+      "Name": "右腿与黑丝玛丽珍鞋"
+    },
+    {
+      "Id": "26_leg_L",
+      "Name": "左腿与黑丝玛丽珍鞋"
+    },
+    {
+      "Id": "25_skirt",
+      "Name": "多层百褶星空纱裙"
+    },
+    {
+      "Id": "24_neck",
+      "Name": "颈部与锁骨（高清延展）"
+    },
+    {
+      "Id": "24b_neck_shadow",
+      "Name": "动态下巴颈影（蒙版）"
+    },
+    {
+      "Id": "23_arm_R",
+      "Name": "右臂与透纱泡泡袖"
+    },
+    {
+      "Id": "22_arm_L",
+      "Name": "左臂与透纱泡泡袖"
+    },
+    {
+      "Id": "21_torso_outfit",
+      "Name": "白衬衫与金纹束腰"
+    },
+    {
+      "Id": "20_chest_bow",
+      "Name": "绯红丝绒胸前蝴蝶结"
+    },
+    {
+      "Id": "19_choker",
+      "Name": "丝绒星辰颈环"
+    },
+    {
+      "Id": "18c_ear_R",
+      "Name": "右耳（负视差独立）"
+    },
+    {
+      "Id": "18b_ear_L",
+      "Name": "左耳（负视差独立）"
+    },
+    {
+      "Id": "18_face_base",
+      "Name": "素颜无耳脸底（高清）"
+    },
+    {
+      "Id": "18g_cheek_blush",
+      "Name": "白瓷樱花粉动态腮红"
+    },
+    {
+      "Id": "18d_nose",
+      "Name": "高视差鼻尖与高光"
+    },
+    {
+      "Id": "15_sclera_R",
+      "Name": "右眼白（硬件蒙版）"
+    },
+    {
+      "Id": "14_sclera_L",
+      "Name": "左眼白（硬件蒙版）"
+    },
+    {
+      "Id": "13_iris_R",
+      "Name": "右眼星眸虹膜（4x高清）"
+    },
+    {
+      "Id": "12_iris_L",
+      "Name": "左眼星眸虹膜（4x高清）"
+    },
+    {
+      "Id": "13b_eye_hi_main_R",
+      "Name": "右眼主高光（果冻物理）"
+    },
+    {
+      "Id": "12b_eye_hi_main_L",
+      "Name": "左眼主高光（果冻物理）"
+    },
+    {
+      "Id": "13c_eye_hi_sub_R",
+      "Name": "右眼星芒副高光"
+    },
+    {
+      "Id": "12c_eye_hi_sub_L",
+      "Name": "左眼星芒副高光"
+    },
+    {
+      "Id": "13d_eye_starry_R",
+      "Name": "右眼星星眼特效层"
+    },
+    {
+      "Id": "12d_eye_starry_L",
+      "Name": "左眼星星眼特效层"
+    },
+    {
+      "Id": "11b_lash_lower_R",
+      "Name": "右眼静止下睫毛"
+    },
+    {
+      "Id": "10b_lash_lower_L",
+      "Name": "左眼静止下睫毛"
+    },
+    {
+      "Id": "11f_lash_side_R",
+      "Name": "右眼外眼角侧睫毛（收折）"
+    },
+    {
+      "Id": "10f_lash_side_L",
+      "Name": "左眼外眼角侧睫毛（收折）"
+    },
+    {
+      "Id": "11_lash_upper_R",
+      "Name": "右眼上睫毛（无跳变连续闭眼）"
+    },
+    {
+      "Id": "10_lash_upper_L",
+      "Name": "左眼上睫毛（无跳变连续闭眼）"
+    },
+    {
+      "Id": "11c_crease_R",
+      "Name": "右眼双眼皮褶（联动软化）"
+    },
+    {
+      "Id": "10c_crease_L",
+      "Name": "左眼双眼皮褶（联动软化）"
+    },
+    {
+      "Id": "11e_tears_R",
+      "Name": "右眼晶莹泪光层"
+    },
+    {
+      "Id": "10e_tears_L",
+      "Name": "左眼晶莹泪光层"
+    },
+    {
+      "Id": "16a_mouth_closed_smile",
+      "Name": "甜美微笑闭嘴（樱唇精绘）"
+    },
+    {
+      "Id": "16b_mouth_closed_cat",
+      "Name": "超萌喵喵嘴 :3（精绘）"
+    },
+    {
+      "Id": "16c_mouth_closed_pout",
+      "Name": "傲娇轻抿嘟嘴 へ（精绘）"
+    },
+    {
+      "Id": "17a_mouth_open_A",
+      "Name": "元音 A · 灿烂大笑（精绘）"
+    },
+    {
+      "Id": "17b_mouth_open_I",
+      "Name": "元音 I · 甜甜露齿笑（精绘）"
+    },
+    {
+      "Id": "17c_mouth_open_E",
+      "Name": "元音 E · 轻快歌唱（精绘）"
+    },
+    {
+      "Id": "17d_mouth_open_O",
+      "Name": "元音 O · 呆萌圆嘴（精绘）"
+    },
+    {
+      "Id": "17e_mouth_open_U",
+      "Name": "元音 U · 娇俏樱桃嘟嘴"
+    },
+    {
+      "Id": "17f_mouth_open_wavy",
+      "Name": "委屈害羞波浪嘴 ︿（精绘）"
+    },
+    {
+      "Id": "09_eyebrow_R",
+      "Name": "右眉毛（透眉联动）"
+    },
+    {
+      "Id": "08_eyebrow_L",
+      "Name": "左眉毛（透眉联动）"
+    },
+    {
+      "Id": "07_hair_chest_R",
+      "Name": "右胸前垂发（2段摆锤）"
+    },
+    {
+      "Id": "06_hair_chest_L",
+      "Name": "左胸前垂发（2段摆锤）"
+    },
+    {
+      "Id": "05_hair_side_R",
+      "Name": "右鬓角发（2段摆锤）"
+    },
+    {
+      "Id": "04_hair_side_L",
+      "Name": "左鬓角发（2段摆锤）"
+    },
+    {
+      "Id": "03_hair_bangs",
+      "Name": "前刘海与头顶发（投影）"
+    },
+    {
+      "Id": "09b_eyebrow_R_through",
+      "Name": "右眉透刘海层"
+    },
+    {
+      "Id": "08b_eyebrow_L_through",
+      "Name": "左眉透刘海层"
+    },
+    {
+      "Id": "02_hair_acc_stars_R",
+      "Name": "双星金发卡（右）"
+    },
+    {
+      "Id": "01_hair_acc_camellia_L",
+      "Name": "山茶花与红绸发饰（左）"
+    }
+  ]
+}

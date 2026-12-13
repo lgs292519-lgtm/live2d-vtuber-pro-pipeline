@@ -1,0 +1,70 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "yaoyao.moc3",
+    "Textures": [
+      "texture_00.png"
+    ],
+    "Physics": "yaoyao.physics3.json",
+    "DisplayInfo": "yaoyao.cdi3.json",
+    "Expressions": [
+      {
+        "Name": "neutral",
+        "File": "neutral.exp3.json"
+      },
+      {
+        "Name": "happy",
+        "File": "happy.exp3.json"
+      },
+      {
+        "Name": "wink",
+        "File": "wink.exp3.json"
+      },
+      {
+        "Name": "starry",
+        "File": "starry.exp3.json"
+      },
+      {
+        "Name": "shy",
+        "File": "shy.exp3.json"
+      },
+      {
+        "Name": "surprised",
+        "File": "surprised.exp3.json"
+      },
+      {
+        "Name": "pout",
+        "File": "pout.exp3.json"
+      },
+      {
+        "Name": "teary",
+        "File": "teary.exp3.json"
+      },
+      {
+        "Name": "tilt_cute",
+        "File": "tilt_cute.exp3.json"
+      },
+      {
+        "Name": "cool",
+        "File": "cool.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}
