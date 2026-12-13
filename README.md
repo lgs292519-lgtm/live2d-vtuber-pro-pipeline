@@ -10,7 +10,9 @@
 
 ### 1. 瑶瑶 · 冰蓝星穹公主（54 层 Pro / 57 原生渲染网格）
 - **模型目录**：[`models/yaoyao_vts_model/`](./models/yaoyao_vts_model/)（含 `yaoyao.moc3`、`texture_00.png`、`yaoyao.model3.json`、`yaoyao.physics3.json`、`yaoyao.cdi3.json`、`yaoyao.vtube.json`、10 套表情 `.exp3.json`、`icon.png`）
-- **完整包下载**（含 VTS 模型 + 离线单文件 HTML + 54 层 Cubism PSD + 10 秒 MP4）：见 [GitHub Releases](../../releases/latest)
+- **完整包下载**（含 VTS 模型 + 离线单文件 HTML + 54 层 Cubism PSD + 10 秒 MP4）：
+  - **百度网盘（永久有效）**：https://pan.baidu.com/s/1h44xslJVrNWdXruwhxyYHQ （提取码：`cmtc`）
+  - **GitHub Release**：[v1.0.0](../../releases/latest)
 - **官方 Live2D Cubism Core 9 姿态实拍验证**：
 
 ![Yaoyao Official Cubism Core 9-Pose Verification](./assets/yaoyao_official_cubism_core_9poses.png)
@@ -19,7 +21,9 @@
 
 ### 2. 墨璃星夜 · 黑长直少女（53 层 Pro / 56 原生渲染网格）
 - **模型目录**：[`models/moli_xingye_vts_model/`](./models/moli_xingye_vts_model/)（含 `moli_xingye.moc3`、`texture_00.png`、`moli_xingye.model3.json`、`moli_xingye.physics3.json`、`moli_xingye.cdi3.json`、`moli_xingye.vtube.json`、10 套表情 `.exp3.json`、`icon.png`）
-- **完整包下载**（含 VTS 模型 + 离线单文件 HTML + 53 层 Cubism PSD + 10 秒 MP4）：见 [GitHub Releases](../../releases/latest)
+- **完整包下载**（含 VTS 模型 + 离线单文件 HTML + 53 层 Cubism PSD + 10 秒 MP4）：
+  - **百度网盘（永久有效）**：https://pan.baidu.com/s/1UaP_PRv7olvfSLhAvUPJvQ （提取码：`xhvn`）
+  - **GitHub Release**：[v1.0.0](../../releases/latest)
 - **官方 Live2D Cubism Core 9 姿态实拍验证**：
 
 ![Moli Xingye Official Cubism Core 9-Pose Verification](./assets/moli_official_cubism_core_9poses.png)
